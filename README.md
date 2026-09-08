@@ -12,7 +12,7 @@ The overall winner is determined after all 5 rounds have been played.
 CONCEPTS USED:
 Variables
 User Input
-Comditional Statements
+Conditional Statements
 Loops
 Random Module
 Score tracking
